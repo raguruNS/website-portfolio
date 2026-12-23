@@ -1,0 +1,12 @@
+{
+  "name": "nitheesh-portfolio-backend",
+  "version": "1.0.0",
+  "description": "Backend server for R. Nitheesh's portfolio website (serves frontend, data API, and contact form).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

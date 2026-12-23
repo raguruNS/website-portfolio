@@ -1,0 +1,47 @@
+{
+  "profile": {
+    "name": "R. Nitheesh",
+    "institution": "Amrita Vishwa Vidyapeetham",
+    "tagline": "University student working across sensor systems and applied research — from IoT-based irrigation to documented cultural studies.",
+    "email": "youremail@example.com",
+    "linkedin": ""
+  },
+  "skills": [
+    {
+      "title": "Sensors & IoT",
+      "description": "Soil-moisture and environmental sensor research, applied to real-world systems like smart irrigation."
+    },
+    {
+      "title": "Research & Writing",
+      "description": "Structured academic reports, documentary scripting, and cultural research with clear narrative framing."
+    },
+    {
+      "title": "Team Collaboration",
+      "description": "Comfortable contributing to group projects — topic scoping, coordination, and shared documentation."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Smart Irrigation System",
+      "description": "A group engineering project exploring automated irrigation. Contributed topic selection and research into soil-moisture sensing methods to trigger watering decisions.",
+      "tags": ["IoT", "Sensors", "Group project"]
+    },
+    {
+      "title": "Sankranthi Documentary Script",
+      "description": "Wrote a structured 5-minute documentary script on the Sankranthi festival for an Indian Knowledge System course.",
+      "tags": ["Scriptwriting", "Cultural research"]
+    },
+    {
+      "title": "Sankranthi Cultural Report",
+      "description": "A comprehensive written report on the Sankranthi festival of Andhra Pradesh — its traditions, history, and regional variations.",
+      "tags": ["Research", "Report writing"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Amrita Vishwa Vidyapeetham",
+      "program": "Undergraduate studies — add your program & specialization",
+      "when": "Ongoing"
+    }
+  ]
+}

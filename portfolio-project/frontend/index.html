@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>R. Nitheesh — Portfolio</title>
+<meta name="description" content="R. Nitheesh — BCA student, developer and technology enthusiast.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+<div class="grain"></div>
+
+<nav>
+  <div class="wrap">
+    <div class="logo">R<span>.</span>N</div>
+    <ul class="navlinks" id="navlinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="navtoggle" id="navtoggle" aria-label="Toggle menu">☰</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- HOME -->
+
+<section id="home">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow" id="e1">Portfolio — Alliance University</div>
+      <h1 class="name" id="e2">R. Nitheesh<br><em>builds & innovates.</em></h1>
+      <p class="tagline" id="e3">
+        BCA student passionate about software development, Artificial
+        Intelligence, web technologies and building practical digital
+        solutions. Exploring ideas and transforming them into real-world projects.
+      </p>
+      <div class="hero-cta" id="e4">
+        <a href="#projects" class="btn btn-solid">See my work</a>
+        <a href="#contact" class="btn btn-outline">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="photo-wrap" id="e5">
+      <div class="photo-frame">
+        <img src="assets/photo.jpg" alt="Portrait of R. Nitheesh">
+      </div>
+      <div class="photo-tag"><b>R. Nitheesh</b><br>Student · Developer</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="section-head">
+    <h2>About</h2>
+  </div>
+
+  <div class="about-grid">
+    <div>
+      <p>
+        I'm <b>R. Nitheesh</b>, a Bachelor of Computer Applications
+        student at <b>Alliance University</b>.
+      </p>
+      <p>
+        I'm interested in software development, Artificial Intelligence,
+        web technologies, data analytics and building innovative applications.
+      </p>
+      <p>
+        My development projects include <b>SecureX</b>, a house security
+        management platform, <b>FleetXChange</b>, a commercial vehicle
+        marketplace, and an e-commerce website.
+      </p>
+      <p>
+        I continuously work on improving my technical skills,
+        exploring emerging technologies and building impactful products.
+      </p>
+    </div>
+
+    <ul class="fact-list">
+      <li><span>Institution</span><span>Alliance University</span></li>
+      <li><span>Degree</span><span>BCA</span></li>
+      <li><span>Focus areas</span><span>Development · AI · Technology</span></li>
+      <li><span>Projects</span><span>SecureX · FleetXChange · E-commerce</span></li>
+      <li><span>Status</span><span>Open to opportunities</span></li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+  <div class="section-head">
+    <h2>Skills</h2>
+    <p>Technologies and tools I work with.</p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-cell">
+      <h3>Programming</h3>
+      <p>Python, Java, SQL and Data Structures and Algorithms.</p>
+    </div>
+
+    <div class="skill-cell">
+      <h3>Web Development</h3>
+      <p>HTML, CSS, JavaScript, React and Node.js.</p>
+    </div>
+
+    <div class="skill-cell">
+      <h3>AI & Machine Learning</h3>
+      <p>Generative AI, Machine Learning, TensorFlow and Deep Learning.</p>
+    </div>
+
+    <div class="skill-cell">
+      <h3>Database & Analytics</h3>
+      <p>MySQL, MongoDB, PostgreSQL, Power BI, Pandas and NumPy.</p>
+    </div>
+
+    <div class="skill-cell">
+      <h3>Tools & Platforms</h3>
+      <p>Git, GitHub, VS Code and modern development platforms.</p>
+    </div>
+
+    <div class="skill-cell">
+      <h3>Problem Solving</h3>
+      <p>Analytical thinking, debugging, research and collaboration.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- PROJECTS: EXACTLY THREE -->
+
+<section id="projects">
+  <div class="section-head">
+    <h2>Projects</h2>
+    <p>A selection of my development projects.</p>
+  </div>
+
+  <div class="projects">
+
+    <!-- PROJECT 01: SECUREX -->
+
+    <div class="project">
+      <div class="idx">01</div>
+      <div>
+        <h3>SecureX — House Security Management</h3>
+        <p>
+          A digital house security management platform designed to connect
+          residents, security officers and administrators. Features include
+          user registration, security request management, officer workflows,
+          case tracking and administrative controls.
+        </p>
+
+        <div class="tags">
+          <span class="tag">React</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Tailwind CSS</span>
+          <span class="tag">Supabase</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Drizzle ORM</span>
+        </div>
+
+        <div class="hero-cta project-links">
+          <a href="https://securexhousesecurity.lovable.app"
+             class="btn btn-solid" target="_blank" rel="noopener noreferrer">
+            Live Demo ↗
+          </a>
+          <a href="https://github.com/raguruNS/securexhousesecurity"
+             class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- PROJECT 02: FLEETXCHANGE -->
+
+    <div class="project">
+      <div class="idx">02</div>
+      <div>
+        <h3>FleetXChange — Commercial Vehicle Marketplace</h3>
+        <p>
+          A digital marketplace for buying and selling second-hand buses,
+          trucks and commercial vehicle spare parts. The platform focuses
+          on vehicle listings, seller accounts, image uploads, pricing
+          and buyer-seller interaction.
+        </p>
+
+        <div class="tags">
+          <span class="tag">React</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Web Development</span>
+          <span class="tag">Database</span>
+          <span class="tag">Marketplace</span>
+        </div>
+
+        <div class="hero-cta project-links">
+          <a href="https://fleetxchange3218.lovable.app"
+             class="btn btn-solid" target="_blank" rel="noopener noreferrer">
+            Live Demo ↗
+          </a>
+          <a href="https://github.com/raguruNS/fleetxchange3218"
+             class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- PROJECT 03: E-COMMERCE WEBSITE -->
+
+    <div class="project">
+      <div class="idx">03</div>
+      <div>
+        <h3>E-commerce Website</h3>
+        <p>
+          A web-based e-commerce project focused on online product
+          presentation and shopping experiences. Add your original
+          project description here to retain its exact features.
+        </p>
+
+        <div class="tags">
+          <span class="tag">E-commerce</span>
+          <span class="tag">Web Development</span>
+          <span class="tag">Online Shopping</span>
+        </div>
+
+        <div class="hero-cta project-links">
+          <!-- Replace # with your original project URL -->
+          <a href="#"
+             class="btn btn-solid">
+            Live Demo
+          </a>
+
+          <!-- Replace # with your original GitHub URL -->
+          <a href="#"
+             class="btn btn-outline">
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CERTIFICATES: 13 UNIQUE CERTIFICATES -->
+
+<section id="certificates">
+  <div class="section-head">
+    <h2>Certificates</h2>
+    <p>Professional certifications and continuous learning achievements.</p>
+  </div>
+
+  <div class="projects">
+
+    <div class="project">
+      <div class="idx">01</div>
+      <div>
+        <h3><a href="https://coursera.org/verify/LNS8E3SLZIXN" target="_blank" rel="noopener noreferrer">Generative AI with Large Language Models</a></h3>
+        <p>DeepLearning.AI & Amazon Web Services · Coursera · September 2026</p>
+        <div class="tags"><span class="tag">Generative AI</span><span class="tag">LLMs</span></div>
+        <div class="hero-cta project-links">
+          <a href="https://coursera.org/verify/LNS8E3SLZIXN" class="btn btn-solid" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+          <a href="https://coursera.org/verify/LNS8E3SLZIXN" class="btn btn-outline" target="_blank">Verify ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="idx">02</div>
+      <div>
+        <h3><a href="https://coursera.org/verify/4RWCTN5K6RR1" target="_blank" rel="noopener noreferrer">Neural Networks and Deep Learning</a></h3>
+        <p>DeepLearning.AI · Coursera · September 2026</p>
+        <div class="tags"><span class="tag">Deep Learning</span><span class="tag">Neural Networks</span></div>
+        <div class="hero-cta project-links">
+          <a href="https://coursera.org/verify/4RWCTN5K6RR1" class="btn btn-solid" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+          <a href="https://coursera.org/verify/4RWCTN5K6RR1" class="btn btn-outline" target="_blank">Verify ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="idx">03</div>
+      <div>
+        <h3><a href="https://coursera.org/verify/HB9RY1E89IOB" target="_blank" rel="noopener noreferrer">Data Analysis and Visualization with Power BI</a></h3>
+        <p>Microsoft · Coursera · September 2026</p>
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">Data Analytics</span></div>
+        <div class="hero-cta project-links">
+          <a href="https://coursera.org/verify/HB9RY1E89IOB" class="btn btn-solid" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+          <a href="https://coursera.org/verify/HB9RY1E89IOB" class="btn btn-outline" target="_blank">Verify ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="idx">04</div>
+      <div>
+        <h3><a href="https://coursera.org/verify/7UC55SUEK0D1" target="_blank" rel="noopener noreferrer">Introduction to Internet of Things</a></h3>
+        <p>IIT Bombay · Coursera · September 2026</p>
+        <div class="tags"><span class="tag">IoT</span><span class="tag">Sensors</span></div>
+        <div class="hero-cta project-links">
+          <a href="https://coursera.org/verify/7UC55SUEK0D1" class="btn btn-solid" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+          <a href="https://coursera.org/verify/7UC55SUEK0D1" class="btn btn-outline" target="_blank">Verify ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="idx">05</div>
+      <div>
+        <h3><a href="assets/certificates/effective-leadership.pdf" target="_blank" rel="noopener noreferrer">Effective Leadership</a></h3>
+        <p>HP LIFE · HP Foundation · September 2026</p>
+        <div class="tags"><span class="tag">Leadership</span><span class="tag">Professional Skills</span></div>
+        <div class="hero-cta project-links">
+          <a href="assets/certificates/effective-leadership.pdf" class="btn btn-solid" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="idx">06</div>
+      <div>
+        <h3><a href="assets/certificates/strategic-planning-ai.pdf" target="_blank" rel="noopener noreferrer">Strategic Planning in the AI Age</a></h3>
+        <p>HP LIFE · HP Foundation · October 2026</p>
+        <div class="tags"><span class="tag">AI</span><span class="tag">Strategic Planning</span></div>
+        <div class="hero-cta project-links">
+          <a href="assets/certificates/strategic-planning-ai.pdf" class="btn btn-solid" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="idx">07</div>
+      <div>
+        <h3><a href="https://coursera.org/verify/DKJIM8KMHCDT" target="_blank" rel="noopener noreferrer">Data Analysis with Python: From Raw Data to Insights</a></h3>
+        <p>IBM · Coursera · March 2025</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Data Analysis</span></div>
+        <div class="hero-cta project-links">
+          <a href="https://coursera.org/verify/DKJIM8KMHCDT" class="btn btn-solid" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+          <a href="https://coursera.org/verify/DKJIM8KMHCDT" class="btn btn-outline" target="_blank">Verify ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="idx">08</div>
+      <div>
+        <h3><a href="https://coursera.org/verify/EUAYKHMNGFU4" target="_blank" rel="noopener noreferrer">Data Warehouse Fundamentals</a></h3>
+        <p>IBM · Coursera · March 2026</p>
+        <div class="tags"><span class="tag">Data Warehouse</span><span class="tag">IBM</span></div>
+        <div class="hero-cta project-links">
+          <a href="https://coursera.org/verify/EUAYKHMNGFU4" class="btn btn-solid" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+          <a href="https://coursera.org/verify/EUAYKHMNGFU4" class="btn btn-outline" target="_blank">Verify ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="idx">09</div>
+      <div>
+        <h3><a href="https://coursera.org/verify/G9IVMAO1DCS3" target="_blank" rel="noopener noreferrer">Introduction to Software Engineering</a></h3>
+        <p>IBM · Coursera · March 2026</p>
+        <div class="tags"><span class="tag">Software Engineering</span><span class="tag">IBM</span></div>
+        <div class="hero-cta project-links">
+          <a href="https://coursera.org/verify/G9IVMAO1DCS3" class="btn btn-solid" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+          <a href="https://coursera.org/verify/G9IVMAO1DCS3" class="btn btn-outline" target="_blank">Verify ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="idx">10</div>
+      <div>
+        <h3><a href="https://coursera.org/verify/MHBSJU3OH4PT" target="_blank" rel="noopener noreferrer">Network Security</a></h3>
+        <p>Cisco · Coursera · September 2025</p>
+        <div class="tags"><span class="tag">Cybersecurity</span><span class="tag">Networking</span></div>
+        <div class="hero-cta project-links">
+          <a href="https://coursera.org/verify/MHBSJU3OH4PT" class="btn btn-solid" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+          <a href="https://coursera.org/verify/MHBSJU3OH4PT" class="btn btn-outline" target="_blank">Verify ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="idx">11</div>
+      <div>
+        <h3><a href="https://coursera.org/verify/SKX2U8X77DWJ" target="_blank" rel="noopener noreferrer">Introduction to Object-Oriented Programming with Java</a></h3>
+        <p>LearnQuest · Coursera · March 2025</p>
+        <div class="tags"><span class="tag">Java</span><span class="tag">OOP</span></div>
+        <div class="hero-cta project-links">
+          <a href="https://coursera.org/verify/SKX2U8X77DWJ" class="btn btn-solid" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+          <a href="https://coursera.org/verify/SKX2U8X77DWJ" class="btn btn-outline" target="_blank">Verify ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="idx">12</div>
+      <div>
+        <h3><a href="https://coursera.org/verify/RGA2Q1NKB5ID" target="_blank" rel="noopener noreferrer">Developing Interpersonal Skills</a></h3>
+        <p>IBM · Coursera · November 2024</p>
+        <div class="tags"><span class="tag">Communication</span><span class="tag">Professional Skills</span></div>
+        <div class="hero-cta project-links">
+          <a href="https://coursera.org/verify/RGA2Q1NKB5ID" class="btn btn-solid" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+          <a href="https://coursera.org/verify/RGA2Q1NKB5ID" class="btn btn-outline" target="_blank">Verify ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="idx">13</div>
+      <div>
+        <h3><a href="https://coursera.org/verify/GA7DDN3QHE0E" target="_blank" rel="noopener noreferrer">Programming for Everybody (Getting Started with Python)</a></h3>
+        <p>University of Michigan · Coursera · November 2024</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Programming</span></div>
+        <div class="hero-cta project-links">
+          <a href="https://coursera.org/verify/GA7DDN3QHE0E" class="btn btn-solid" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+          <a href="https://coursera.org/verify/GA7DDN3QHE0E" class="btn btn-outline" target="_blank">Verify ↗</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- EDUCATION: ALL THREE -->
+
+<section id="education">
+  <div class="section-head">
+    <h2>Education</h2>
+  </div>
+
+  <div class="edu-list">
+
+    <div class="edu-item">
+      <div class="num">01</div>
+      <div>
+        <h4>Alliance University</h4>
+        <div class="meta">Bachelor of Computer Applications (BCA)</div>
+      </div>
+      <div class="when">2024 – 2028</div>
+    </div>
+
+    <div class="edu-item">
+      <div class="num">02</div>
+      <div>
+        <h4>Sri Chaitanya Junior College</h4>
+        <div class="meta">Intermediate Education · Kurnool</div>
+      </div>
+      <div class="when">Completed</div>
+    </div>
+
+    <div class="edu-item">
+      <div class="num">03</div>
+      <div>
+        <h4>Sri Chaitanya High School</h4>
+        <div class="meta">Secondary School Education · Kurnool</div>
+      </div>
+      <div class="when">Completed</div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+  <div class="contact-box">
+    <div>
+      <h2>Let's talk</h2>
+      <p>
+        Open to internships, collaborations and interesting technology
+        projects. Reach out directly or send a message.
+      </p>
+
+      <ul class="contact-links">
+        <li>
+          <span class="label">Email</span>
+          <a href="mailto:nitheeshraguru@gmail.com">nitheeshraguru@gmail.com</a>
+        </li>
+
+        <li>
+          <span class="label">Institution</span>
+          <a href="#education">Alliance University</a>
+        </li>
+
+        <li>
+          <span class="label">LinkedIn</span>
+          <a href="https://www.linkedin.com/in/nitheesh-sai-raguru-/"
+             id="linkedin-link" target="_blank" rel="noopener noreferrer">
+            Connect on LinkedIn ↗
+          </a>
+        </li>
+
+        <li>
+          <span class="label">GitHub</span>
+          <a href="https://github.com/raguruNS"
+             target="_blank" rel="noopener noreferrer">
+            github.com/raguruNS ↗
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <form id="cform">
+      <input type="text" id="cname" placeholder="Your name" required>
+      <input type="email" id="cemail" placeholder="Your email" required>
+      <textarea id="cmessage" placeholder="Message" required></textarea>
+      <button type="submit">Send message</button>
+      <div class="form-note" id="cnote">
+        Opens your email app with this message pre-filled.
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 R. Nitheesh. Built for portfolio purposes.</p>
+    <p>Alliance University</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
